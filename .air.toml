@@ -1,0 +1,3 @@
+cmd = "go build -o ./tmp/app ./cmd/server && ./tmp/app"
+include_dir = ["cmd", "internal", "data"]
+exclude_dir = ["node_modules", "tmp", ".git"]
